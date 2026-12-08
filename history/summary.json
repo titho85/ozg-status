@@ -12,7 +12,7 @@
     "uptimeYear": "99.69%",
     "time": 1785,
     "timeDay": 1411,
-    "timeWeek": 1326,
+    "timeWeek": 1289,
     "timeMonth": 1540,
     "timeYear": 1775,
     "dailyMinutesDown": {
@@ -46,7 +46,7 @@
     "uptimeYear": "99.38%",
     "time": 1508,
     "timeDay": 1411,
-    "timeWeek": 1143,
+    "timeWeek": 1112,
     "timeMonth": 1542,
     "timeYear": 1562,
     "dailyMinutesDown": {
@@ -78,17 +78,17 @@
     "url": "https://ebgv.hannover-stadt.de/intelliform/sign-in?rhsso-muk-ebgv-prod=show&rhsso-bund-id-prod=show&form=show&target=eyJjIjoiaUNMeHFnPT0iLCJ0IjoiT2tyYiIsImsiOiIvaW50ZWxsaWZvcm0vdWkvY2FzZXMvLS9oYW5ub3Zlci12YmEvaW5kZXg7TGFuZGVzaGF1cHRzdGFkdCBIYW5ub3ZlciAtIFVudGVyZSBCYXVhdWZzaWNodHNiZWjDtnJkZSBPbmxpbmU7dmJhLWxvZ2luIn0&guest=true",
     "icon": "https://hannover.gov.de/favicon.ico",
     "slug": "virtuelles-bauamt-hannover",
-    "status": "up",
+    "status": "down",
     "uptime": "99.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
-    "time": 1039,
-    "timeDay": 922,
-    "timeWeek": 1112,
-    "timeMonth": 937,
-    "timeYear": 1060,
+    "time": 1037,
+    "timeDay": 818,
+    "timeWeek": 1074,
+    "timeMonth": 929,
+    "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-07-08": 99,
       "2026-08-15": 54,
@@ -98,7 +98,8 @@
       "2026-08-30": 80,
       "2026-10-05": 104,
       "2026-10-04": 37,
-      "2026-11-02": 120
+      "2026-11-02": 120,
+      "2026-12-08": 1
     }
   },
   {
@@ -107,14 +108,14 @@
     "icon": "https://hannover.gov.de/favicon.ico",
     "slug": "terminbuchung-buergeraemter-hannover",
     "status": "up",
-    "uptime": "98.29%",
+    "uptime": "98.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.50%",
     "time": 5697,
     "timeDay": 7088,
-    "timeWeek": 6826,
+    "timeWeek": 6603,
     "timeMonth": 7350,
     "timeYear": 6205,
     "dailyMinutesDown": {
@@ -146,7 +147,7 @@
     "uptimeYear": "99.58%",
     "time": 2432,
     "timeDay": 4454,
-    "timeWeek": 3978,
+    "timeWeek": 3882,
     "timeMonth": 4046,
     "timeYear": 2931,
     "dailyMinutesDown": {
@@ -173,7 +174,7 @@
     "uptimeYear": "99.60%",
     "time": 2263,
     "timeDay": 4562,
-    "timeWeek": 3622,
+    "timeWeek": 3518,
     "timeMonth": 3840,
     "timeYear": 2694,
     "dailyMinutesDown": {
@@ -200,7 +201,7 @@
     "uptimeYear": "99.62%",
     "time": 2103,
     "timeDay": 3976,
-    "timeWeek": 4123,
+    "timeWeek": 4101,
     "timeMonth": 3679,
     "timeYear": 2549,
     "dailyMinutesDown": {
@@ -227,7 +228,7 @@
     "uptimeYear": "99.63%",
     "time": 2046,
     "timeDay": 3729,
-    "timeWeek": 3251,
+    "timeWeek": 3263,
     "timeMonth": 3248,
     "timeYear": 2496,
     "dailyMinutesDown": {
