@@ -1,7 +1,7 @@
 url: https://ebgv.hannover-stadt.de/intelliform/sign-in?rhsso-muk-ebgv-prod=show&rhsso-bund-id-prod=show&form=show&target=eyJjIjoiaUNMeHFnPT0iLCJ0IjoiT2tyYiIsImsiOiIvaW50ZWxsaWZvcm0vdWkvY2FzZXMvLS9oYW5ub3Zlci12YmEvaW5kZXg7TGFuZGVzaGF1cHRzdGFkdCBIYW5ub3ZlciAtIFVudGVyZSBCYXVhdWZzaWNodHNiZWjDtnJkZSBPbmxpbmU7dmJhLWxvZ2luIn0&guest=true
 status: down
-code: 503
-responseTime: 713
-lastUpdated: 2026-12-08T15:39:46.227Z
+code: 555
+responseTime: 515
+lastUpdated: 2026-12-09T07:31:42.823Z
 startTime: 2024-01-30T10:42:28.431Z
 generator: Upptime <https://github.com/upptime/upptime>
